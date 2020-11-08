@@ -20,3 +20,5 @@ The `itchy-cordova` repository itself (before running `npm install` or anything 
 ├── package-lock.json (package lock for NPM)
 └── README.md (README file for GitHub and more)
 ```
+
+After you're familiar with the structure, you can look at the [LESS stylesheet documentation]() if you're interested in how the application looks or the [JavaScript module documentation]() if you want to improve or add functionality.
