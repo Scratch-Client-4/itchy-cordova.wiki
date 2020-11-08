@@ -4,4 +4,4 @@ If you've read [What is Itchy?](https://github.com/Scratch-Client-4/itchy-cordov
 - [Cordova's dependencies](https://cordova.apache.org/)
 - [Android Studio](https://developer.android.com/studio) (well, technically you just need the SDK but Android Studio is the easiest way to get it)
 
-Now that you've got everything, run `npm install` to automatically install Cordova and Parcel as well as any other external scripts used in Itchy.  Go ahead and run `cordova platform add android` if you're planning on building an APK file to be run on an Android phone or emulator.  Now that you're ready for development, take a look at the project structure.  
+Now that you've got everything, run `npm install` to automatically install Cordova and Parcel as well as any other external scripts used in Itchy.  Go ahead and run `cordova platform add android` if you're planning on building an APK file to be run on an Android phone or emulator.  Now that you're ready for development, take a look at the [project structure](https://github.com/Scratch-Client-4/itchy-cordova/wiki/Project-structure).  
